@@ -12,8 +12,8 @@ Looking for **Software Engineering co-op roles for Winter 2027**.
 
 ### Tech I use
 
-- **Languages** Python, C++, C, JavaScript, Swift, SQL
-- **Tools** ROS2, Docker, Firebase, Supabase, Electron, Playwright, Git
+- **Languages** Python, C++, C, JavaScript, SQL
+- **Tools** ROS2, Docker, Firebase, Supabase, Git
 
 ### Find me
 
