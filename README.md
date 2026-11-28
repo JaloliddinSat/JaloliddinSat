@@ -1,20 +1,23 @@
 # Hi, I'm Jalol
 
-Math student at the University of Waterloo (Computational Math + Stats) building apps, automation tools and robotics software.
-Looking for **Software Engineering co-op roles for Winter 2027**.
+I study Computational Math and Statistics at the University of Waterloo. Most of my time outside class goes into building apps, automation tools and robotics software.
 
-### What I'm building
+I'm looking for software engineering co-op roles for Winter 2027.
 
-- 📱 **[StepNote](https://apps.apple.com/us/app/stepnote-ai-study-workspace/id6767399609)** is an AI tutoring app for iPad, live on the App Store. It walks students through problems step by step without giving away answers. Built with Swift, Firebase, Supabase and Cloudflare Workers.
-- 🤖 **WATonomous** is where I work as an Autonomous Systems Developer, writing C++ and ROS2 for costmaps, A* path planning and Pure Pursuit control.
-- 🛩️ **WARG** is the robotics team where I write software as a Robotics Software Developer.
-- 🧭 **Waypoint** is my job search automation tool. It monitors postings, logs them and handles outreach, built with Python and Playwright.
+### Projects
 
-### Tech I use
+- **[StepNote](https://apps.apple.com/us/app/stepnote-ai-study-workspace/id6767399609)**, an AI tutoring app for iPad that's live on the App Store. It helps students work through problems step by step instead of handing them the answer. Swift, Firebase, Supabase, Cloudflare Workers.
+- **[Waypoint](https://github.com/JaloliddinSat/Waypoint)**, the tool I use to run my own job search. It finds postings, tracks applications and helps with outreach. Python, Playwright, Electron.
 
-- **Languages** Python, C++, C, JavaScript, SQL
-- **Tools** ROS2, Docker, Firebase, Supabase, Git
+### Teams
 
-### Find me
+- **WATonomous**, autonomous systems developer. I write C++ and ROS2 for costmaps, A* path planning and Pure Pursuit control.
+- **WARG**, robotics software developer.
 
-[Website](https://jalolsatimov.com) · [LinkedIn](https://linkedin.com/in/jalolsatimov) · jsatimov@uwaterloo.ca
+### Tech
+
+Python, C++, C, JavaScript, SQL, ROS2, Docker, Firebase, Supabase, Git
+
+### Contact
+
+[jalolsatimov.com](https://jalolsatimov.com) · [LinkedIn](https://linkedin.com/in/jalolsatimov) · jsatimov@uwaterloo.ca
