@@ -11,7 +11,7 @@ I'm looking for software engineering co-op roles for Winter 2027.
 
 ### Teams
 
-- **WATonomous**, autonomous systems developer. I write C++ and ROS2 for costmaps, A* path planning and Pure Pursuit control.
+- **WATonomous**, autonomous systems developer. I write C++ and ROS2 for costmaps, A* path planning and waypoint control.
 - **WARG**, robotics software developer.
 
 ### Tech
