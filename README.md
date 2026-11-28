@@ -1,4 +1,4 @@
-# Hi, I'm Jalol 👋
+# Hi, I'm Jalol
 
 Math student at the University of Waterloo (Computational Math + Stats) building apps, automation tools and robotics software.
 Looking for **Software Engineering co-op roles for Winter 2027**.
